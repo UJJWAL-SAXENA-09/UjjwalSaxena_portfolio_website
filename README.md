@@ -4,7 +4,7 @@ Start with [HTMLPage1.html](UjjwalSaxena_portfolio_website/HTMLPage1.html).
 
 ## Preview locally
 
-Open the HTML file in a browser to inspect the static page.
+Open the HTML file directly in a browser for a local preview.
 
 Page styling is included in the HTML file’s `<style>` block.
 
