@@ -9,3 +9,5 @@ Open the HTML file in a browser to inspect the static page.
 Page styling is included in the HTML file’s `<style>` block.
 
 The page also loads CSS and JavaScript from external CDNs, which require a network connection.
+
+Before publishing, replace the hard-coded Windows image paths with relative paths and include the corresponding image files.
