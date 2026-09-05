@@ -6,7 +6,7 @@ Start with [HTMLPage1.html](UjjwalSaxena_portfolio_website/HTMLPage1.html).
 
 Open the HTML file directly in a browser for a local preview.
 
-Page styling is included in the HTML file’s `<style>` block.
+Local page styles are in the HTML file’s `<style>` block.
 
 The page also loads CSS and JavaScript from external CDNs, which require a network connection.
 
