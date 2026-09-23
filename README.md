@@ -8,7 +8,7 @@ Open the HTML file directly in a browser for a local preview.
 
 Local page styles are in the HTML file’s `<style>` block.
 
-The page also loads CSS and JavaScript from external CDNs, which require a network connection.
+A network connection is needed to load the external CSS and JavaScript dependencies.
 
 Before publishing, replace the hard-coded Windows image paths with relative paths and include the corresponding image files.
 
